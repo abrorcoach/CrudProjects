@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{ED78BB0F-73C3-4AAA-B9EE-CA98C19CB5B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CqrsMusicAlbum.Api", "src\CqrsMusicAlbum.Api\CqrsMusicAlbum.Api.csproj", "{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CqrsMusicAlbum.Application", "src\CqrsMusicAlbum.Application\CqrsMusicAlbum.Application.csproj", "{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CqrsMusicAlbum.Domain", "src\CqrsMusicAlbum.Domain\CqrsMusicAlbum.Domain.csproj", "{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CqrsMusicAlbum.Infrastructure", "src\CqrsMusicAlbum.Infrastructure\CqrsMusicAlbum.Infrastructure.csproj", "{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD} = {ED78BB0F-73C3-4AAA-B9EE-CA98C19CB5B5}
+		{272FCB0D-354F-48C8-9E2F-58DCDBFFA619} = {ED78BB0F-73C3-4AAA-B9EE-CA98C19CB5B5}
+		{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146} = {ED78BB0F-73C3-4AAA-B9EE-CA98C19CB5B5}
+		{02EAD18F-73D0-44F8-A19C-A71655F6DBA8} = {ED78BB0F-73C3-4AAA-B9EE-CA98C19CB5B5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86A6C823-D981-463D-BC06-D48157CA6674}
+	EndGlobalSection
+EndGlobal

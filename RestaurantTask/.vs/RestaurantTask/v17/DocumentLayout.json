@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.infrastructure\\restauranttask.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|solutionrelative:src\\restauranttask.infrastructure\\restauranttask.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\restauranttask.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\restauranttask.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|solutionrelative:src\\restauranttask.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|solutionrelative:src\\restauranttask.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.infrastructure\\persistence\\repositories\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|solutionrelative:src\\restauranttask.infrastructure\\persistence\\repositories\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.api\\endpoints\\restaurantendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|solutionrelative:src\\restauranttask.api\\endpoints\\restaurantendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|solutionrelative:src\\restauranttask.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|solutionrelative:src\\restauranttask.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.infrastructure\\persistence\\migrations\\20251001124313_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|solutionrelative:src\\restauranttask.infrastructure\\persistence\\migrations\\20251001124313_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{302893B5-6832-49EE-928F-DB560C8F7389}|src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj|solutionrelative:src\\restauranttask.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.api\\restauranttask.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{78547361-BC0D-4E83-B196-381B89CFA7CF}|src\\RestaurantTask.Api\\RestaurantTask.Api.csproj|solutionrelative:src\\restauranttask.api\\restauranttask.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D439A07-DACA-433D-8398-8A0D47EE75DC}|src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.domain\\restauranttask.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9D439A07-DACA-433D-8398-8A0D47EE75DC}|src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj|solutionrelative:src\\restauranttask.domain\\restauranttask.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\services\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\services\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\services\\irestaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\services\\irestaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D439A07-DACA-433D-8398-8A0D47EE75DC}|src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.domain\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D439A07-DACA-433D-8398-8A0D47EE75DC}|src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj|solutionrelative:src\\restauranttask.domain\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\dtos\\restaurantgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\dtos\\restaurantgetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\dtos\\restaurantcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\dtos\\restaurantcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\dtos\\restaurantupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\dtos\\restaurantupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.application\\interfaces\\irestaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BBE5CC1-3F39-4E12-AD7D-1ECA18EDB746}|src\\RestaurantTask.Application\\RestaurantTask.Application.csproj|solutionrelative:src\\restauranttask.application\\interfaces\\irestaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D439A07-DACA-433D-8398-8A0D47EE75DC}|src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\restauranttask\\src\\restauranttask.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D439A07-DACA-433D-8398-8A0D47EE75DC}|src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj|solutionrelative:src\\restauranttask.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\RestaurantTask.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T12:32:16.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:53:13.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestaurantTask.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\RestaurantTask.Application.csproj",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\RestaurantTask.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\RestaurantTask.Application.csproj",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\RestaurantTask.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T12:02:58.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestaurantTask.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj",
+              "RelativeToolTip": "src\\RestaurantTask.Infrastructure\\RestaurantTask.Infrastructure.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T11:58:51.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RestaurantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\Persistence\\Repositories\\RestaurantRepository.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Infrastructure\\Persistence\\Repositories\\RestaurantRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\Persistence\\Repositories\\RestaurantRepository.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Infrastructure\\Persistence\\Repositories\\RestaurantRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:09:56.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RestaurantEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\Endpoints\\RestaurantEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Api\\Endpoints\\RestaurantEndpoints.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\Endpoints\\RestaurantEndpoints.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Api\\Endpoints\\RestaurantEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:00:49.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\Configurations\\DatabaseConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Api\\Configurations\\DatabaseConfiguration.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\Configurations\\DatabaseConfiguration.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Api\\Configurations\\DatabaseConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:33:46.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\Program.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Api\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:41:12.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251001124313_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\Persistence\\Migrations\\20251001124313_InitialCreate.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Infrastructure\\Persistence\\Migrations\\20251001124313_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\Persistence\\Migrations\\20251001124313_InitialCreate.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Infrastructure\\Persistence\\Migrations\\20251001124313_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:43:14.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:10:55.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RestaurantTask.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\RestaurantTask.Api.csproj",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Api\\RestaurantTask.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Api\\RestaurantTask.Api.csproj",
+              "RelativeToolTip": "src\\RestaurantTask.Api\\RestaurantTask.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T11:58:01.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RestaurantTask.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj",
+              "RelativeToolTip": "src\\RestaurantTask.Domain\\RestaurantTask.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T12:02:57.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestaurantService.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Services\\RestaurantService.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\Services\\RestaurantService.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Services\\RestaurantService.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\Services\\RestaurantService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAmwHMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:20:13.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRestaurantService.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Services\\IRestaurantService.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\Services\\IRestaurantService.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Services\\IRestaurantService.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\Services\\IRestaurantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:20:35.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RestaurantGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Dtos\\RestaurantGetDto.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\Dtos\\RestaurantGetDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Dtos\\RestaurantGetDto.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\Dtos\\RestaurantGetDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:18:01.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Domain\\Entities\\Restaurant.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Domain\\Entities\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Domain\\Entities\\Restaurant.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Domain\\Entities\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:55:32.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:52:28.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RestaurantCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Dtos\\RestaurantCreateDto.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\Dtos\\RestaurantCreateDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Dtos\\RestaurantCreateDto.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\Dtos\\RestaurantCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:18:15.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RestaurantUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Dtos\\RestaurantUpdateDto.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\Dtos\\RestaurantUpdateDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Dtos\\RestaurantUpdateDto.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\Dtos\\RestaurantUpdateDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:18:28.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IRestaurantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Interfaces\\IRestaurantRepository.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Application\\Interfaces\\IRestaurantRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Application\\Interfaces\\IRestaurantRepository.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Application\\Interfaces\\IRestaurantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T12:05:40.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\RestaurantTask.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\RestaurantTask\\src\\RestaurantTask.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\RestaurantTask.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:52:50.116Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

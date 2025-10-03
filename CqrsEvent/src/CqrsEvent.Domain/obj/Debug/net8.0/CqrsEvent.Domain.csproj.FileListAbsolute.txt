@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\bin\Debug\net8.0\CqrsEvent.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\bin\Debug\net8.0\CqrsEvent.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\bin\Debug\net8.0\CqrsEvent.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\refint\CqrsEvent.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\CqrsEvent.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Domain\obj\Debug\net8.0\ref\CqrsEvent.Domain.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ZUGuxVC4ELNiq8u5iyujcjI2uKX1IWpTn8RCY2VvW9g=",
+  "Source": "CqrsTicket.Api",
+  "BasePath": "_content/CqrsTicket.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

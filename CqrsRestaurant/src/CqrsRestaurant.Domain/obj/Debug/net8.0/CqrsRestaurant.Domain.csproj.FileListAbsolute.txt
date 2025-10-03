@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\bin\Debug\net8.0\CqrsRestaurant.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\bin\Debug\net8.0\CqrsRestaurant.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\bin\Debug\net8.0\CqrsRestaurant.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\refint\CqrsRestaurant.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\CqrsRestaurant.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Domain\obj\Debug\net8.0\ref\CqrsRestaurant.Domain.dll

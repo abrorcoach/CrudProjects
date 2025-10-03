@@ -1,0 +1,15 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\bin\Debug\net8.0\Employee.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\bin\Debug\net8.0\Employee.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\bin\Debug\net8.0\Employee.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\bin\Debug\net8.0\Employee.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\bin\Debug\net8.0\Employee.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.55D0FAD1.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\refint\Employee.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\Employee.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\EmployeeTask\src\Employee.Application\obj\Debug\net8.0\ref\Employee.Application.dll

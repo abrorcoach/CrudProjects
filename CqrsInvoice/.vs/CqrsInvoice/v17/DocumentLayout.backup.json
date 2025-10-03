@@ -1,0 +1,482 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.infrastructure\\persistence\\repositories\\invoicereadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|solutionrelative:src\\cqrsinvoice.infrastructure\\persistence\\repositories\\invoicereadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|solutionrelative:src\\cqrsinvoice.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\interfaces\\iinvoicewriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\interfaces\\iinvoicewriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\interfaces\\iinvoicereadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\interfaces\\iinvoicereadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.api\\cqrsinvoice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|solutionrelative:src\\cqrsinvoice.api\\cqrsinvoice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\cqrsinvoice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\cqrsinvoice.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B799125-9787-4C55-9275-CC4B8B558A1C}|src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.domain\\cqrsinvoice.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B799125-9787-4C55-9275-CC4B8B558A1C}|src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj|solutionrelative:src\\cqrsinvoice.domain\\cqrsinvoice.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.infrastructure\\cqrsinvoice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|solutionrelative:src\\cqrsinvoice.infrastructure\\cqrsinvoice.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|solutionrelative:src\\cqrsinvoice.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.api\\controllers\\invocescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|solutionrelative:src\\cqrsinvoice.api\\controllers\\invocescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|solutionrelative:src\\cqrsinvoice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{427DC341-8D02-44D1-B736-7D3D9E8D112E}|src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj|solutionrelative:src\\cqrsinvoice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\queries\\getinvoicebyid\\getinvoicebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\queries\\getinvoicebyid\\getinvoicebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\queries\\getinvoicebyid\\getinvoicebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\queries\\getinvoicebyid\\getinvoicebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\queries\\getallinvoces\\getallinvoicesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\queries\\getallinvoces\\getallinvoicesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\queries\\getallinvoces\\getallinvoiceshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\queries\\getallinvoces\\getallinvoiceshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\dtos\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\dtos\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\commands\\deleteinvoice\\deleteinvoicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\commands\\deleteinvoice\\deleteinvoicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\commands\\deleteinvoice\\deleteinvoicecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\commands\\deleteinvoice\\deleteinvoicecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\commands\\updateinvoice\\updateinvoicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\commands\\updateinvoice\\updateinvoicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\commands\\createinvoice\\createinvoicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\commands\\createinvoice\\createinvoicehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\commands\\updateinvoice\\updateinvoicecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\commands\\updateinvoice\\updateinvoicecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\commands\\createinvoice\\createinvoicecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\commands\\createinvoice\\createinvoicecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.infrastructure\\persistence\\repositories\\invoicewriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|solutionrelative:src\\cqrsinvoice.infrastructure\\persistence\\repositories\\invoicewriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B799125-9787-4C55-9275-CC4B8B558A1C}|src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.domain\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B799125-9787-4C55-9275-CC4B8B558A1C}|src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj|solutionrelative:src\\cqrsinvoice.domain\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B799125-9787-4C55-9275-CC4B8B558A1C}|src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B799125-9787-4C55-9275-CC4B8B558A1C}|src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj|solutionrelative:src\\cqrsinvoice.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39D72EF9-0EDF-483C-BC4D-230B7D6B3270}|src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj|solutionrelative:src\\cqrsinvoice.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsinvoice\\src\\cqrsinvoice.infrastructure\\persistence\\migrations\\20251002125140_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9B56836-4EA4-4523-87FD-549D0B42BF12}|src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj|solutionrelative:src\\cqrsinvoice.infrastructure\\persistence\\migrations\\20251002125140_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IInvoiceReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Interfaces\\IInvoiceReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Interfaces\\IInvoiceReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Interfaces\\IInvoiceReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Interfaces\\IInvoiceReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:38:29.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IInvoiceWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Interfaces\\IInvoiceWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Interfaces\\IInvoiceWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Interfaces\\IInvoiceWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Interfaces\\IInvoiceWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:39:22.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoiceReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:47:57.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:43:17.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CqrsInvoice.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\CqrsInvoice.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T12:06:10.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CqrsInvoice.Domain",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj",
+              "RelativeToolTip": "src\\CqrsInvoice.Domain\\CqrsInvoice.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T13:39:35.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CqrsInvoice.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj",
+              "RelativeToolTip": "src\\CqrsInvoice.Api\\CqrsInvoice.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T11:46:20.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:09:05.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InvocesController.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\Controllers\\InvocesController.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Api\\Controllers\\InvocesController.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\Controllers\\InvocesController.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Api\\Controllers\\InvocesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:56:32.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CqrsInvoice.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj",
+              "RelativeToolTip": "src\\CqrsInvoice.Infrastructure\\CqrsInvoice.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T11:45:43.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CqrsInvoice.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T12:41:53.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Api\\Program.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:47:43.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251002125140_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\Migrations\\20251002125140_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Infrastructure\\Persistence\\Migrations\\20251002125140_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\Migrations\\20251002125140_test1.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Infrastructure\\Persistence\\Migrations\\20251002125140_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:51:40.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetInvoiceByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdHandler.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:38:41.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetInvoiceByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdQuery.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Queries\\GetInvoiceById\\GetInvoiceByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:38:49.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetAllInvoicesQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesQuery.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:29:25.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InvoiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Dtos\\InvoiceDto.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Dtos\\InvoiceDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Dtos\\InvoiceDto.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Dtos\\InvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:33:49.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetAllInvoicesHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesHandler.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Queries\\GetAllInvoces\\GetAllInvoicesHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:27:51.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteInvoiceHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceHandler.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:17:44.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeleteInvoiceCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceCommand.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Commands\\DeleteInvoice\\DeleteInvoiceCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:17:23.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateInvoiceHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceHandler.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:13:41.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateInvoiceCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceCommand.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Commands\\UpdateInvoice\\UpdateInvoiceCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:13:16.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateInvoiceHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceHandler.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:04:57.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateInvoiceCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceCommand.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Commands\\CreateInvoice\\CreateInvoiceCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:04:35.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "InvoiceWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Infrastructure\\Persistence\\Repositories\\InvoiceWriteRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:48:11.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Domain\\Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Domain\\Entities\\Invoice.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Domain\\Entities\\Invoice.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Domain\\Entities\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:33:03.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:08:16.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsInvoice.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsInvoice\\src\\CqrsInvoice.Application\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsInvoice.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:07:49.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

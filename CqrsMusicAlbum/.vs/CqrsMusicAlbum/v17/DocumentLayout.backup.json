@@ -1,0 +1,483 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.api\\controllers\\musicalbumcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|solutionrelative:src\\cqrsmusicalbum.api\\controllers\\musicalbumcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Migrations\\20251003055232_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Migrations\\20251003055232_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|solutionrelative:src\\cqrsmusicalbum.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|solutionrelative:src\\cqrsmusicalbum.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|solutionrelative:src\\cqrsmusicalbum.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|solutionrelative:src\\cqrsmusicalbum.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\queries\\getallmusicalbums\\getallmusicalbumquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\queries\\getallmusicalbums\\getallmusicalbumquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\queries\\getallmusicalbums\\getallmusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\queries\\getallmusicalbums\\getallmusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\queries\\getmusicalbumbyid\\getmusicalbumbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\queries\\getmusicalbumbyid\\getmusicalbumbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\queries\\getmusicalbumbyid\\getmusicalbumbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\queries\\getmusicalbumbyid\\getmusicalbumbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\commands\\deletemusicalbum\\deletemusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\commands\\deletemusicalbum\\deletemusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\commands\\updatemusicalbum\\updatemusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\commands\\updatemusicalbum\\updatemusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\commands\\createmusicalbum\\createmusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\commands\\createmusicalbum\\createmusicalbumhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\commands\\deletemusicalbum\\deletemusicalbumcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\commands\\deletemusicalbum\\deletemusicalbumcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\commands\\updatemusicalbum\\updatemusicalbumcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\commands\\updatemusicalbum\\updatemusicalbumcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\commands\\createmusicalbum\\createmusicalbumcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\commands\\createmusicalbum\\createmusicalbumcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\dtos\\musicalbumdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\dtos\\musicalbumdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.infrastructure\\persistence\\repositories\\musicalbumwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|solutionrelative:src\\cqrsmusicalbum.infrastructure\\persistence\\repositories\\musicalbumwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.infrastructure\\persistence\\repositories\\musicalbumreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|solutionrelative:src\\cqrsmusicalbum.infrastructure\\persistence\\repositories\\musicalbumreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\interfaces\\imusicalbumwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\interfaces\\imusicalbumwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\interfaces\\imusicalbumreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\interfaces\\imusicalbumreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.infrastructure\\cqrsmusicalbum.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{02EAD18F-73D0-44F8-A19C-A71655F6DBA8}|src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj|solutionrelative:src\\cqrsmusicalbum.infrastructure\\cqrsmusicalbum.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\cqrsmusicalbum.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\cqrsmusicalbum.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.api\\cqrsmusicalbum.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3898DA8F-6397-4C00-A5A7-1C706BEF9DAD}|src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj|solutionrelative:src\\cqrsmusicalbum.api\\cqrsmusicalbum.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}|src\\CqrsMusicAlbum.Domain\\CqrsMusicAlbum.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.domain\\entities\\musicalbum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}|src\\CqrsMusicAlbum.Domain\\CqrsMusicAlbum.Domain.csproj|solutionrelative:src\\cqrsmusicalbum.domain\\entities\\musicalbum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}|src\\CqrsMusicAlbum.Domain\\CqrsMusicAlbum.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDBE0A5-3C01-40D4-9EB4-AEFE54812146}|src\\CqrsMusicAlbum.Domain\\CqrsMusicAlbum.Domain.csproj|solutionrelative:src\\cqrsmusicalbum.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsmusicalbum\\src\\cqrsmusicalbum.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{272FCB0D-354F-48C8-9E2F-58DCDBFFA619}|src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj|solutionrelative:src\\cqrsmusicalbum.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MusicAlbumController.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\Controllers\\MusicAlbumController.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Api\\Controllers\\MusicAlbumController.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\Controllers\\MusicAlbumController.cs*",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Api\\Controllers\\MusicAlbumController.cs*",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:53:09.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251003055232_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Migrations\\20251003055232_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Migrations\\20251003055232_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Migrations\\20251003055232_test1.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Migrations\\20251003055232_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:52:32.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\Program.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Api\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:50:44.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T05:50:08.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetAllMusicAlbumHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumHandler.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:47:57.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllMusicAlbumQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumQuery.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Queries\\GetAllMusicAlbums\\GetAllMusicAlbumQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:47:07.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:28:57.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:31:45.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetMusicAlbumByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdQuery.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:47:27.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetMusicAlbumByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdHandler.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Queries\\GetMusicAlbumById\\GetMusicAlbumByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:48:16.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteMusicAlbumHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumHandler.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:46:36.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateMusicAlbumHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumHandler.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA6wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:46:15.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateMusicAlbumHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumHandler.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:45:52.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteMusicAlbumCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumCommand.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Commands\\DeleteMusicAlbum\\DeleteMusicAlbumCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:45:23.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateMusicAlbumCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumCommand.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Commands\\UpdateMusicAlbum\\UpdateMusicAlbumCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:44:37.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateMusicAlbumCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumCommand.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Commands\\CreateMusicAlbum\\CreateMusicAlbumCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:44:12.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MusicAlbumDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Dtos\\MusicAlbumDto.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Dtos\\MusicAlbumDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Dtos\\MusicAlbumDto.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Dtos\\MusicAlbumDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:43:48.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MusicAlbumWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:41:12.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MusicAlbumReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Infrastructure\\Persistence\\Repositories\\MusicAlbumReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:39:58.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IMusicAlbumWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:35:06.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IMusicAlbumReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Interfaces\\IMusicAlbumReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:34:42.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CqrsMusicAlbum.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Infrastructure\\CqrsMusicAlbum.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T05:33:50.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CqrsMusicAlbum.Application",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\CqrsMusicAlbum.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T05:33:39.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CqrsMusicAlbum.Api",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Api\\CqrsMusicAlbum.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T05:33:30.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MusicAlbum.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Domain\\Entities\\MusicAlbum.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Domain\\Entities\\MusicAlbum.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Domain\\Entities\\MusicAlbum.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Domain\\Entities\\MusicAlbum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:31:55.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:28:33.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsMusicAlbum.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsMusicAlbum\\src\\CqrsMusicAlbum.Application\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsMusicAlbum.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:28:13.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

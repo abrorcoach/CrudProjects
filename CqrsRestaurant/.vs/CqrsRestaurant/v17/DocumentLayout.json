@@ -1,0 +1,500 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003073029_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003073029_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|solutionrelative:src\\cqrsrestaurant.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003072706_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003072706_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|solutionrelative:src\\cqrsrestaurant.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.api\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|solutionrelative:src\\cqrsrestaurant.api\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\queries\\getrestaurantbyid\\getrestaurantbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\queries\\getrestaurantbyid\\getrestaurantbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\queries\\getallrestaurants\\getallrestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\queries\\getallrestaurants\\getallrestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\queries\\getrestaurantbyid\\getrestaurantbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\queries\\getrestaurantbyid\\getrestaurantbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\queries\\getallrestaurants\\getallrestaurantquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\queries\\getallrestaurants\\getallrestaurantquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\commands\\deleterestaurant\\deleterestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\commands\\deleterestaurant\\deleterestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\commands\\updaterestaurant\\updaterestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\commands\\updaterestaurant\\updaterestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\commands\\createrestaurant\\createrestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\commands\\createrestaurant\\createrestauranthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\commands\\deleterestaurant\\deleterestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\commands\\deleterestaurant\\deleterestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\commands\\updaterestaurant\\updaterestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\commands\\updaterestaurant\\updaterestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\commands\\createrestaurant\\createrestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\commands\\createrestaurant\\createrestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|solutionrelative:src\\cqrsrestaurant.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.infrastructure\\persistence\\repositories\\restaurantwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|solutionrelative:src\\cqrsrestaurant.infrastructure\\persistence\\repositories\\restaurantwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.infrastructure\\persistence\\repositories\\restaurantreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|solutionrelative:src\\cqrsrestaurant.infrastructure\\persistence\\repositories\\restaurantreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|solutionrelative:src\\cqrsrestaurant.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\interfaces\\irestaurantwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\interfaces\\irestaurantwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\interfaces\\irestaurantreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\interfaces\\irestaurantreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.infrastructure\\cqrsrestaurant.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{92888044-4D07-4588-8073-979D3F8D0CAF}|src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj|solutionrelative:src\\cqrsrestaurant.infrastructure\\cqrsrestaurant.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\cqrsrestaurant.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\cqrsrestaurant.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.api\\cqrsrestaurant.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE8CE10F-BDAB-4098-912F-8592C8BED534}|src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj|solutionrelative:src\\cqrsrestaurant.api\\cqrsrestaurant.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\dtos\\restaurantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\dtos\\restaurantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADEA3E2-2C52-4518-805C-AC632DAAED54}|src\\CqrsRestaurant.Domain\\CqrsRestaurant.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.domain\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADEA3E2-2C52-4518-805C-AC632DAAED54}|src\\CqrsRestaurant.Domain\\CqrsRestaurant.Domain.csproj|solutionrelative:src\\cqrsrestaurant.domain\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADEA3E2-2C52-4518-805C-AC632DAAED54}|src\\CqrsRestaurant.Domain\\CqrsRestaurant.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADEA3E2-2C52-4518-805C-AC632DAAED54}|src\\CqrsRestaurant.Domain\\CqrsRestaurant.Domain.csproj|solutionrelative:src\\cqrsrestaurant.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsrestaurant\\src\\cqrsrestaurant.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF3FBE3C-043D-42CD-B58E-E1477BA81E57}|src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj|solutionrelative:src\\cqrsrestaurant.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251003073029_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003073029_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003073029_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003073029_test1.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003073029_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:30:30.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CqrsRestaurant.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T07:27:27.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251003072706_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003072706_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003072706_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003072706_test1.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Migrations\\20251003072706_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:27:07.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\Program.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Api\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:25:47.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RestaurantsController.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\Controllers\\RestaurantsController.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Api\\Controllers\\RestaurantsController.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\Controllers\\RestaurantsController.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Api\\Controllers\\RestaurantsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:25:12.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetRestaurantByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdHandler.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:24:00.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllRestaurantHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantHandler.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:23:41.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetRestaurantByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdQuery.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Queries\\GetRestaurantById\\GetRestaurantByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:23:17.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllRestaurantQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantQuery.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Queries\\GetAllRestaurants\\GetAllRestaurantQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:23:00.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteRestaurantHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantHandler.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:22:32.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateRestaurantHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantHandler.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:22:12.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateRestaurantHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantHandler.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:21:52.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DeleteRestaurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantCommand.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Commands\\DeleteRestaurant\\DeleteRestaurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:21:25.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateRestaurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantCommand.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Commands\\UpdateRestaurant\\UpdateRestaurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:21:06.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateRestaurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantCommand.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Commands\\CreateRestaurant\\CreateRestaurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:20:40.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RestaurantWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantWriteRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:16:14.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RestaurantReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\Persistence\\Repositories\\RestaurantReadRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:15:48.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:09:58.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:07:20.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CqrsRestaurant.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj",
+              "RelativeToolTip": "src\\CqrsRestaurant.Infrastructure\\CqrsRestaurant.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T07:13:16.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CqrsRestaurant.Application",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\CqrsRestaurant.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T07:13:08.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IRestaurantReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:11:39.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IRestaurantWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Interfaces\\IRestaurantWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:12:03.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CqrsRestaurant.Api",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj",
+              "RelativeToolTip": "src\\CqrsRestaurant.Api\\CqrsRestaurant.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T07:13:00.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RestaurantDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Dtos\\RestaurantDto.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Dtos\\RestaurantDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Dtos\\RestaurantDto.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Dtos\\RestaurantDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:10:54.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Domain\\Entities\\Restaurant.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Domain\\Entities\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Domain\\Entities\\Restaurant.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Domain\\Entities\\Restaurant.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:10:24.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:07:00.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsRestaurant.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsRestaurant\\src\\CqrsRestaurant.Application\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsRestaurant.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:06:03.115Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

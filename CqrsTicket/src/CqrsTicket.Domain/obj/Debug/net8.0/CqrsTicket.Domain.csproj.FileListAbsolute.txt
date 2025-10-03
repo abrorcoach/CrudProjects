@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\bin\Debug\net8.0\CqrsTicket.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\bin\Debug\net8.0\CqrsTicket.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\bin\Debug\net8.0\CqrsTicket.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\refint\CqrsTicket.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\CqrsTicket.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Domain\obj\Debug\net8.0\ref\CqrsTicket.Domain.dll

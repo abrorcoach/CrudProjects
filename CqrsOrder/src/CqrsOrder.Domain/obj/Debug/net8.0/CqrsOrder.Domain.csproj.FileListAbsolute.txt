@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\bin\Debug\net8.0\CqrsOrder.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\bin\Debug\net8.0\CqrsOrder.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\bin\Debug\net8.0\CqrsOrder.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\refint\CqrsOrder.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\CqrsOrder.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Domain\obj\Debug\net8.0\ref\CqrsOrder.Domain.dll

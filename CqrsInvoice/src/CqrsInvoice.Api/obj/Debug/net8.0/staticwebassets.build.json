@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "aNN/6nZMNBn5jkPdoaucqBJ4LARBkR+mUsGjyiVFrUk=",
+  "Source": "CqrsInvoice.Api",
+  "BasePath": "_content/CqrsInvoice.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

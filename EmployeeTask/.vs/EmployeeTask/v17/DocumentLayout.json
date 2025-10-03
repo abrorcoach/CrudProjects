@@ -1,0 +1,393 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|solutionrelative:src\\employee.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.api\\endpoints\\employeeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|solutionrelative:src\\employee.api\\endpoints\\employeeendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.api\\employee.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|solutionrelative:src\\employee.api\\employee.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.infrastructure\\employee.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|solutionrelative:src\\employee.infrastructure\\employee.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|solutionrelative:src\\employee.api\\configurations\\databaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1C0DCF80-FF41-4817-B9DC-CBFA14E2B716}|src\\Employee.Api\\Employee.Api.csproj|solutionrelative:src\\employee.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|solutionrelative:src\\employee.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.infrastructure\\persistence\\configurations\\employeeconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|solutionrelative:src\\employee.infrastructure\\persistence\\configurations\\employeeconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|solutionrelative:src\\employee.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.infrastructure\\persistence\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|solutionrelative:src\\employee.infrastructure\\persistence\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE89EB55-8601-45BC-A8CF-FD4A6B8D3EC1}|src\\Employee.Domain\\Employee.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.domain\\employee.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE89EB55-8601-45BC-A8CF-FD4A6B8D3EC1}|src\\Employee.Domain\\Employee.Domain.csproj|solutionrelative:src\\employee.domain\\employee.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\employee.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\employee.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE89EB55-8601-45BC-A8CF-FD4A6B8D3EC1}|src\\Employee.Domain\\Employee.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.domain\\entities\\employeeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE89EB55-8601-45BC-A8CF-FD4A6B8D3EC1}|src\\Employee.Domain\\Employee.Domain.csproj|solutionrelative:src\\employee.domain\\entities\\employeeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\dtos\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\dtos\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\dtos\\employeegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\dtos\\employeegetdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.application\\dtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6729C21C-754E-47DF-8180-9109BA897AF5}|src\\Employee.Application\\Employee.Application.csproj|solutionrelative:src\\employee.application\\dtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.infrastructure\\persistence\\migrations\\20250927101337_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4088FEFA-9368-4D7A-9034-D6D633393CC6}|src\\Employee.Infrastructure\\Employee.Infrastructure.csproj|solutionrelative:src\\employee.infrastructure\\persistence\\migrations\\20250927101337_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE89EB55-8601-45BC-A8CF-FD4A6B8D3EC1}|src\\Employee.Domain\\Employee.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\employeetask\\src\\employee.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE89EB55-8601-45BC-A8CF-FD4A6B8D3EC1}|src\\Employee.Domain\\Employee.Domain.csproj|solutionrelative:src\\employee.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Configurations\\DatabaseConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Api\\Configurations\\DatabaseConfiguration.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Configurations\\DatabaseConfiguration.cs",
+              "RelativeToolTip": "src\\Employee.Api\\Configurations\\DatabaseConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:51:38.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Employee.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\Employee.Infrastructure\\Employee.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Employee.Infrastructure.csproj",
+              "RelativeToolTip": "src\\Employee.Infrastructure\\Employee.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T09:00:13.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Employee.Api.csproj",
+              "RelativeDocumentMoniker": "src\\Employee.Api\\Employee.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Employee.Api.csproj",
+              "RelativeToolTip": "src\\Employee.Api\\Employee.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T09:58:32.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Program.cs",
+              "RelativeToolTip": "src\\Employee.Api\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:12:49.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Endpoints\\EmployeeEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Api\\Endpoints\\EmployeeEndpoints.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\Endpoints\\EmployeeEndpoints.cs",
+              "RelativeToolTip": "src\\Employee.Api\\Endpoints\\EmployeeEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:06:50.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Employee.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Employee.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T09:47:16.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Employee.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:11:16.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "src\\Employee.Application\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T12:13:40.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "src\\Employee.Application\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T12:14:17.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Employee.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:06:32.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\Configurations\\EmployeeConfigurations.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Infrastructure\\Persistence\\Configurations\\EmployeeConfigurations.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\Configurations\\EmployeeConfigurations.cs",
+              "RelativeToolTip": "src\\Employee.Infrastructure\\Persistence\\Configurations\\EmployeeConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:08:07.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\Employee.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:05:46.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Infrastructure\\Persistence\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "src\\Employee.Infrastructure\\Persistence\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:29:23.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "src\\Employee.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:14:05.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.Domain",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Domain\\Employee.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\Employee.Domain\\Employee.Domain.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Domain\\Employee.Domain.csproj",
+              "RelativeToolTip": "src\\Employee.Domain\\Employee.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T12:03:08.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeItem.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Domain\\Entities\\EmployeeItem.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Domain\\Entities\\EmployeeItem.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Domain\\Entities\\EmployeeItem.cs",
+              "RelativeToolTip": "src\\Employee.Domain\\Entities\\EmployeeItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:07:04.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Dtos\\EmployeeUpdateDto.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Dtos\\EmployeeUpdateDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Dtos\\EmployeeUpdateDto.cs",
+              "RelativeToolTip": "src\\Employee.Application\\Dtos\\EmployeeUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:42:25.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Employee.Application.csproj",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Employee.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Employee.Application.csproj",
+              "RelativeToolTip": "src\\Employee.Application\\Employee.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T12:36:35.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeGetDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Dtos\\EmployeeGetDto.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Dtos\\EmployeeGetDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Dtos\\EmployeeGetDto.cs",
+              "RelativeToolTip": "src\\Employee.Application\\Dtos\\EmployeeGetDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:42:00.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Dtos\\EmployeeCreateDto.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Application\\Dtos\\EmployeeCreateDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Application\\Dtos\\EmployeeCreateDto.cs",
+              "RelativeToolTip": "src\\Employee.Application\\Dtos\\EmployeeCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:42:13.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250927101337_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\Migrations\\20250927101337_InitialCreate.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Infrastructure\\Persistence\\Migrations\\20250927101337_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Infrastructure\\Persistence\\Migrations\\20250927101337_InitialCreate.cs",
+              "RelativeToolTip": "src\\Employee.Infrastructure\\Persistence\\Migrations\\20250927101337_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:13:38.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\Employee.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\EmployeeTask\\src\\Employee.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\Employee.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:06:03.277Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

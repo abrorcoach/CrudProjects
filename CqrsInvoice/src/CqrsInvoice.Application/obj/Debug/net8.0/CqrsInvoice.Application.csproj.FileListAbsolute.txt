@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\bin\Debug\net8.0\CqrsInvoice.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\bin\Debug\net8.0\CqrsInvoice.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\bin\Debug\net8.0\CqrsInvoice.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\bin\Debug\net8.0\CqrsInvoice.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\bin\Debug\net8.0\CqrsInvoice.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvo.EF9EA2D7.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\refint\CqrsInvoice.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\CqrsInvoice.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Application\obj\Debug\net8.0\ref\CqrsInvoice.Application.dll

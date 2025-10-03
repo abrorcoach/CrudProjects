@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\bin\Debug\net8.0\CqrsMusicAlbum.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\bin\Debug\net8.0\CqrsMusicAlbum.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\bin\Debug\net8.0\CqrsMusicAlbum.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\refint\CqrsMusicAlbum.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\CqrsMusicAlbum.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Domain\obj\Debug\net8.0\ref\CqrsMusicAlbum.Domain.dll

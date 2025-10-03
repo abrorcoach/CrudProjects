@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\bin\Debug\net8.0\CqrsRestaurant.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\bin\Debug\net8.0\CqrsRestaurant.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\bin\Debug\net8.0\CqrsRestaurant.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\bin\Debug\net8.0\CqrsRestaurant.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\bin\Debug\net8.0\CqrsRestaurant.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRest.E7FBA321.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\refint\CqrsRestaurant.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\CqrsRestaurant.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsRestaurant\src\CqrsRestaurant.Application\obj\Debug\net8.0\ref\CqrsRestaurant.Application.dll

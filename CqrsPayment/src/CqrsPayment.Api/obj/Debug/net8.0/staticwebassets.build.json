@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "UNC3zgNCVVC3wPylqgcTB/Q3FgxLWcOZZQwU3LU1o/Q=",
+  "Source": "CqrsPayment.Api",
+  "BasePath": "_content/CqrsPayment.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\bin\Debug\net8.0\CqrsInvoice.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\bin\Debug\net8.0\CqrsInvoice.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\bin\Debug\net8.0\CqrsInvoice.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\refint\CqrsInvoice.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\CqrsInvoice.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsInvoice\src\CqrsInvoice.Domain\obj\Debug\net8.0\ref\CqrsInvoice.Domain.dll

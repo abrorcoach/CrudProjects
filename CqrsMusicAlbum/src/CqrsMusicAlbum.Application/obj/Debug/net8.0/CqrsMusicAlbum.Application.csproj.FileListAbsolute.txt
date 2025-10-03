@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\bin\Debug\net8.0\CqrsMusicAlbum.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\bin\Debug\net8.0\CqrsMusicAlbum.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\bin\Debug\net8.0\CqrsMusicAlbum.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\bin\Debug\net8.0\CqrsMusicAlbum.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\bin\Debug\net8.0\CqrsMusicAlbum.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusi.FD07F4ED.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\refint\CqrsMusicAlbum.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\CqrsMusicAlbum.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsMusicAlbum\src\CqrsMusicAlbum.Application\obj\Debug\net8.0\ref\CqrsMusicAlbum.Application.dll

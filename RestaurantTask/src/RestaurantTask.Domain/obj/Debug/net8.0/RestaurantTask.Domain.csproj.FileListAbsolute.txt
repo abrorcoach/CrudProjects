@@ -1,0 +1,11 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\bin\Debug\net8.0\RestaurantTask.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\bin\Debug\net8.0\RestaurantTask.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\bin\Debug\net8.0\RestaurantTask.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\RestaurantTask.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\RestaurantTask.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\RestaurantTask.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\RestaurantTask.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\RestaurantTask.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\refint\RestaurantTask.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\RestaurantTask.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Domain\obj\Debug\net8.0\ref\RestaurantTask.Domain.dll

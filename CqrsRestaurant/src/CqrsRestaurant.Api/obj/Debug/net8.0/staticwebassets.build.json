@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "c9j+buuFWJb2bWaxbos4wyyW3FgftrjuWf8PiYuW6fc=",
+  "Source": "CqrsRestaurant.Api",
+  "BasePath": "_content/CqrsRestaurant.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

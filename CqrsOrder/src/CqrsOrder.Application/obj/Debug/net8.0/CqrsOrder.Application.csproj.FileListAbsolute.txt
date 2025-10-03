@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\bin\Debug\net8.0\CqrsOrder.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\bin\Debug\net8.0\CqrsOrder.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\bin\Debug\net8.0\CqrsOrder.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\bin\Debug\net8.0\CqrsOrder.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\bin\Debug\net8.0\CqrsOrder.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrde.66F58344.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\refint\CqrsOrder.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\CqrsOrder.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsOrder\src\CqrsOrder.Application\obj\Debug\net8.0\ref\CqrsOrder.Application.dll

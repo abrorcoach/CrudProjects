@@ -1,0 +1,12 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\bin\Debug\net8.0\CqrsPayment.Domain.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\bin\Debug\net8.0\CqrsPayment.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\bin\Debug\net8.0\CqrsPayment.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\refint\CqrsPayment.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\CqrsPayment.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Domain\obj\Debug\net8.0\ref\CqrsPayment.Domain.dll

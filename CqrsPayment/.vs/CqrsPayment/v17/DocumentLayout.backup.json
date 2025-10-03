@@ -1,0 +1,475 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|solutionrelative:src\\cqrspayment.api\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.infrastructure\\persistence\\migrations\\20251002172835_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|solutionrelative:src\\cqrspayment.infrastructure\\persistence\\migrations\\20251002172835_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|solutionrelative:src\\cqrspayment.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|solutionrelative:src\\cqrspayment.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|solutionrelative:src\\cqrspayment.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|solutionrelative:src\\cqrspayment.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\queries\\getpaymentbyid\\getpaymentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\queries\\getpaymentbyid\\getpaymentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\queries\\getpaymentbyid\\getpaymentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\queries\\getpaymentbyid\\getpaymentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\queries\\getallpayments\\getallpaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\queries\\getallpayments\\getallpaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\queries\\getallpayments\\getallpaymentquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\queries\\getallpayments\\getallpaymentquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\commands\\updatepayment\\updatepaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\commands\\updatepayment\\updatepaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\commands\\updatepayment\\updatepaymentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\commands\\updatepayment\\updatepaymentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\commands\\deletepayment\\deletepaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\commands\\deletepayment\\deletepaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\commands\\deletepayment\\deletepaymentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\commands\\deletepayment\\deletepaymentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\commands\\createpayment\\createpaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\commands\\createpayment\\createpaymenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\commands\\createpayment\\createpaymentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\commands\\createpayment\\createpaymentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.infrastructure\\persistence\\repositories\\paymentreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|solutionrelative:src\\cqrspayment.infrastructure\\persistence\\repositories\\paymentreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.infrastructure\\persistence\\repositories\\paymentwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|solutionrelative:src\\cqrspayment.infrastructure\\persistence\\repositories\\paymentwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\interfaces\\ipaymentwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\interfaces\\ipaymentwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\interfaces\\ipaymentreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\interfaces\\ipaymentreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.api\\cqrspayment.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{71A2A770-08A3-4DCD-96E6-6B9B93F662A9}|src\\CqrsPayment.Api\\CqrsPayment.Api.csproj|solutionrelative:src\\cqrspayment.api\\cqrspayment.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\cqrspayment.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\cqrspayment.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.infrastructure\\cqrspayment.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8435C072-0E5E-4D5E-8339-D21457E032D8}|src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj|solutionrelative:src\\cqrspayment.infrastructure\\cqrspayment.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD50854-4AA2-4427-9FE8-3CDE3A1F36C8}|src\\CqrsPayment.Domain\\CqrsPayment.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD50854-4AA2-4427-9FE8-3CDE3A1F36C8}|src\\CqrsPayment.Domain\\CqrsPayment.Domain.csproj|solutionrelative:src\\cqrspayment.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BD50854-4AA2-4427-9FE8-3CDE3A1F36C8}|src\\CqrsPayment.Domain\\CqrsPayment.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BD50854-4AA2-4427-9FE8-3CDE3A1F36C8}|src\\CqrsPayment.Domain\\CqrsPayment.Domain.csproj|solutionrelative:src\\cqrspayment.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrspayment\\src\\cqrspayment.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC0CF5E-98A7-4A10-A232-3DAAA66D0EF9}|src\\CqrsPayment.Application\\CqrsPayment.Application.csproj|solutionrelative:src\\cqrspayment.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Api\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\Controllers\\PaymentController.cs*",
+              "RelativeToolTip": "src\\CqrsPayment.Api\\Controllers\\PaymentController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:29:31.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251002172835_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\Migrations\\20251002172835_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Infrastructure\\Persistence\\Migrations\\20251002172835_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\Migrations\\20251002172835_test1.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Infrastructure\\Persistence\\Migrations\\20251002172835_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:28:36.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\Program.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:20:45.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CqrsPayment.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T17:19:30.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetPaymentByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdHandler.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:18:50.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:33:53.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:30:40.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetPaymentByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdQuery.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Queries\\GetPaymentById\\GetPaymentByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:17:58.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllPaymentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentHandler.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:16:00.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllPaymentQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentQuery.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Queries\\GetAllPayments\\GetAllPaymentQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:15:27.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Dtos\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Dtos\\PaymentDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Dtos\\PaymentDto.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Dtos\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:12:05.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdatePaymentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentHandler.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:10:32.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdatePaymentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentCommand.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Commands\\UpdatePayment\\UpdatePaymentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:09:50.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeletePaymentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentHandler.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:06:42.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeletePaymentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentCommand.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Commands\\DeletePayment\\DeletePaymentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:05:48.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreatePaymentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentHandler.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:03:42.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreatePaymentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentCommand.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Commands\\CreatePayment\\CreatePaymentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T17:02:53.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:44:22.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaymentReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Infrastructure\\Persistence\\Repositories\\PaymentReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:43:48.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CqrsPayment.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\CqrsPayment.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Api\\CqrsPayment.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Api\\CqrsPayment.Api.csproj",
+              "RelativeToolTip": "src\\CqrsPayment.Api\\CqrsPayment.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T13:39:54.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPaymentWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Interfaces\\IPaymentWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Interfaces\\IPaymentWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Interfaces\\IPaymentWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Interfaces\\IPaymentWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:40:52.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CqrsPayment.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\CqrsPayment.Application.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\CqrsPayment.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\CqrsPayment.Application.csproj",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\CqrsPayment.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T13:39:42.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPaymentReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Interfaces\\IPaymentReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Interfaces\\IPaymentReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Interfaces\\IPaymentReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Interfaces\\IPaymentReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:37:32.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CqrsPayment.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj",
+              "RelativeToolTip": "src\\CqrsPayment.Infrastructure\\CqrsPayment.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-02T13:39:27.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:35:36.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:30:09.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsPayment.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsPayment\\src\\CqrsPayment.Application\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsPayment.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:29:47.354Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

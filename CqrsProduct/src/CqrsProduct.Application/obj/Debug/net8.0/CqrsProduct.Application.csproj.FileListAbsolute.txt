@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\bin\Debug\net8.0\CqrsProduct.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\bin\Debug\net8.0\CqrsProduct.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\bin\Debug\net8.0\CqrsProduct.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\bin\Debug\net8.0\CqrsProduct.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\bin\Debug\net8.0\CqrsProduct.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProd.5CDE2227.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\refint\CqrsProduct.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\CqrsProduct.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsProduct\src\CqrsProduct.Application\obj\Debug\net8.0\ref\CqrsProduct.Application.dll

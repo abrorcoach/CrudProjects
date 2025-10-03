@@ -1,0 +1,483 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.infrastructure\\persistence\\migrations\\20251003050653_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|solutionrelative:src\\cqrsevent.infrastructure\\persistence\\migrations\\20251003050653_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|solutionrelative:src\\cqrsevent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|solutionrelative:src\\cqrsevent.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|solutionrelative:src\\cqrsevent.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.api\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|solutionrelative:src\\cqrsevent.api\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\queries\\geteventbyid\\geteventbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\queries\\geteventbyid\\geteventbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\queries\\getallevents\\getalleventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\queries\\getallevents\\getalleventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\queries\\geteventbyid\\geteventbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\queries\\geteventbyid\\geteventbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\queries\\getallevents\\getalleventquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\queries\\getallevents\\getalleventquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\commands\\deleteevent\\deleteeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\commands\\deleteevent\\deleteeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\commands\\updateevent\\updateeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\commands\\updateevent\\updateeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\commands\\createevent\\createeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\commands\\createevent\\createeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\commands\\deleteevent\\deleteeventcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\commands\\deleteevent\\deleteeventcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\commands\\updateevent\\updateeventcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\commands\\updateevent\\updateeventcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\commands\\createevent\\createeventcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\commands\\createevent\\createeventcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\dtos\\eventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\dtos\\eventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|solutionrelative:src\\cqrsevent.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.infrastructure\\persistence\\repositories\\eventwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|solutionrelative:src\\cqrsevent.infrastructure\\persistence\\repositories\\eventwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.infrastructure\\persistence\\repositories\\eventreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|solutionrelative:src\\cqrsevent.infrastructure\\persistence\\repositories\\eventreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\interfaces\\ieventwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\interfaces\\ieventwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\interfaces\\ieventreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\interfaces\\ieventreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.infrastructure\\cqrsevent.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3B994AB1-DC8B-436E-8E2C-D4A1F2BECBE3}|src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj|solutionrelative:src\\cqrsevent.infrastructure\\cqrsevent.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\cqrsevent.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\cqrsevent.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.api\\cqrsevent.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F3E1F58-DA79-43DA-8068-C6CF185FFA80}|src\\CqrsEvent.Api\\CqrsEvent.Api.csproj|solutionrelative:src\\cqrsevent.api\\cqrsevent.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0126E49-E0B4-40D6-BEE4-A791BF622E8A}|src\\CqrsEvent.Domain\\CqrsEvent.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.domain\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0126E49-E0B4-40D6-BEE4-A791BF622E8A}|src\\CqrsEvent.Domain\\CqrsEvent.Domain.csproj|solutionrelative:src\\cqrsevent.domain\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0126E49-E0B4-40D6-BEE4-A791BF622E8A}|src\\CqrsEvent.Domain\\CqrsEvent.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0126E49-E0B4-40D6-BEE4-A791BF622E8A}|src\\CqrsEvent.Domain\\CqrsEvent.Domain.csproj|solutionrelative:src\\cqrsevent.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsevent\\src\\cqrsevent.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3325C039-AB73-406F-B837-B35F057F35F4}|src\\CqrsEvent.Application\\CqrsEvent.Application.csproj|solutionrelative:src\\cqrsevent.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251003050653_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\Migrations\\20251003050653_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Infrastructure\\Persistence\\Migrations\\20251003050653_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\Migrations\\20251003050653_test1.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Infrastructure\\Persistence\\Migrations\\20251003050653_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:06:54.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\Program.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Api\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:05:19.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CqrsEvent.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T05:04:25.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventController.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\Controllers\\EventController.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Api\\Controllers\\EventController.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\Controllers\\EventController.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Api\\Controllers\\EventController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:03:52.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetEventByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdHandler.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:01:53.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventHandler.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:01:22.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:38:12.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetEventByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdQuery.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Queries\\GetEventById\\GetEventByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:00:54.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllEventQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventQuery.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Queries\\GetAllEvents\\GetAllEventQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:00:33.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventHandler.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:59:54.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventHandler.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:59:30.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateEventHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventHandler.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:59:03.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DeleteEventCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventCommand.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Commands\\DeleteEvent\\DeleteEventCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:58:37.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateEventCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventCommand.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Commands\\UpdateEvent\\UpdateEventCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:58:12.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateEventCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventCommand.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Commands\\CreateEvent\\CreateEventCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:57:49.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Dtos\\EventDto.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Dtos\\EventDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Dtos\\EventDto.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Dtos\\EventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:57:25.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventWriteRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwCMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:54:43.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EventReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Infrastructure\\Persistence\\Repositories\\EventReadRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:52:31.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IEventWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Interfaces\\IEventWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Interfaces\\IEventWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Interfaces\\IEventWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Interfaces\\IEventWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:48:08.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:43:47.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IEventReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Interfaces\\IEventReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Interfaces\\IEventReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Interfaces\\IEventReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Interfaces\\IEventReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:47:18.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CqrsEvent.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj",
+              "RelativeToolTip": "src\\CqrsEvent.Infrastructure\\CqrsEvent.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T04:46:01.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CqrsEvent.Application",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\CqrsEvent.Application.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\CqrsEvent.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\CqrsEvent.Application.csproj",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\CqrsEvent.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T04:45:51.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CqrsEvent.Api",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\CqrsEvent.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Api\\CqrsEvent.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Api\\CqrsEvent.Api.csproj",
+              "RelativeToolTip": "src\\CqrsEvent.Api\\CqrsEvent.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T04:45:40.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Domain\\Entities\\Event.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Domain\\Entities\\Event.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Domain\\Entities\\Event.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Domain\\Entities\\Event.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:44:07.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:37:48.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsEvent.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsEvent\\src\\CqrsEvent.Application\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsEvent.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:37:22.3Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

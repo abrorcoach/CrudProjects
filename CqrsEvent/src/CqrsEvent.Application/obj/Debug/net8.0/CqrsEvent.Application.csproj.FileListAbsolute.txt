@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\bin\Debug\net8.0\CqrsEvent.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\bin\Debug\net8.0\CqrsEvent.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\bin\Debug\net8.0\CqrsEvent.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\bin\Debug\net8.0\CqrsEvent.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\bin\Debug\net8.0\CqrsEvent.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEven.890B8257.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\refint\CqrsEvent.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\CqrsEvent.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsEvent\src\CqrsEvent.Application\obj\Debug\net8.0\ref\CqrsEvent.Application.dll

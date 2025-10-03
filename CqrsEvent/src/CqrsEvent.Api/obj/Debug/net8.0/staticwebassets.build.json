@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "0PEXKfaGZOf/hCYva4b40V41oObZySYhz1XvA8bQIu0=",
+  "Source": "CqrsEvent.Api",
+  "BasePath": "_content/CqrsEvent.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

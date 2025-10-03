@@ -1,0 +1,15 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\bin\Debug\net8.0\RestaurantTask.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\bin\Debug\net8.0\RestaurantTask.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\bin\Debug\net8.0\RestaurantTask.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\bin\Debug\net8.0\RestaurantTask.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\bin\Debug\net8.0\RestaurantTask.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\Restaura.F1A58BB0.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\refint\RestaurantTask.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\RestaurantTask.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\RestaurantTask\src\RestaurantTask.Application\obj\Debug\net8.0\ref\RestaurantTask.Application.dll

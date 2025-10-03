@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\bin\Debug\net8.0\CqrsPayment.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\bin\Debug\net8.0\CqrsPayment.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\bin\Debug\net8.0\CqrsPayment.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\bin\Debug\net8.0\CqrsPayment.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\bin\Debug\net8.0\CqrsPayment.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPaym.68D0FD65.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\refint\CqrsPayment.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\CqrsPayment.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsPayment\src\CqrsPayment.Application\obj\Debug\net8.0\ref\CqrsPayment.Application.dll

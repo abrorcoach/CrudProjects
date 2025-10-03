@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8IF61UcrLh53od339TUh2TtgFummI+S6jYW0aiFDV4I=",
+  "Source": "RestaurantTask.Api",
+  "BasePath": "_content/RestaurantTask.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

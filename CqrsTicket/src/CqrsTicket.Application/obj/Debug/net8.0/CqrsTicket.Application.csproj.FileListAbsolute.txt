@@ -1,0 +1,16 @@
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\bin\Debug\net8.0\CqrsTicket.Application.deps.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\bin\Debug\net8.0\CqrsTicket.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\bin\Debug\net8.0\CqrsTicket.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\bin\Debug\net8.0\CqrsTicket.Domain.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\bin\Debug\net8.0\CqrsTicket.Domain.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.csproj.AssemblyReference.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.AssemblyInfoInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.AssemblyInfo.cs
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.csproj.CoreCompileInputs.cache
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.sourcelink.json
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTick.9712EE6E.Up2Date
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\refint\CqrsTicket.Application.dll
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\CqrsTicket.Application.pdb
+C:\Users\alish\OneDrive\Рабочий стол\hometask\CqrsTicket\src\CqrsTicket.Application\obj\Debug\net8.0\ref\CqrsTicket.Application.dll

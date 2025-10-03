@@ -1,0 +1,483 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.infrastructure\\persistence\\migrations\\20251003082333_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|solutionrelative:src\\cqrsproduct.infrastructure\\persistence\\migrations\\20251003082333_test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|solutionrelative:src\\cqrsproduct.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|solutionrelative:src\\cqrsproduct.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\queries\\getproductbyid\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\queries\\getproductbyid\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\queries\\getallproducts\\getallproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\queries\\getallproducts\\getallproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\commands\\deleteproduct\\deleteproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\commands\\deleteproduct\\deleteproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\commands\\updateproduct\\updateproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\commands\\updateproduct\\updateproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\commands\\createproduct\\createproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\commands\\createproduct\\createproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\queries\\getproductbyid\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\queries\\getproductbyid\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\queries\\getallproducts\\getallproductquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\queries\\getallproducts\\getallproductquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\commands\\deleteproduct\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\commands\\deleteproduct\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\commands\\updateproduct\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\commands\\updateproduct\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\commands\\createproduct\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\commands\\createproduct\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|solutionrelative:src\\cqrsproduct.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.infrastructure\\persistence\\repositories\\productwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|solutionrelative:src\\cqrsproduct.infrastructure\\persistence\\repositories\\productwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.infrastructure\\persistence\\repositories\\productreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|solutionrelative:src\\cqrsproduct.infrastructure\\persistence\\repositories\\productreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|solutionrelative:src\\cqrsproduct.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\interfaces\\iproductwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\interfaces\\iproductwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\interfaces\\iproductreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\interfaces\\iproductreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D9AE2A-7195-4AD9-AE7D-ECD1ACE2ECC3}|src\\CqrsProduct.Domain\\CqrsProduct.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D9AE2A-7195-4AD9-AE7D-ECD1ACE2ECC3}|src\\CqrsProduct.Domain\\CqrsProduct.Domain.csproj|solutionrelative:src\\cqrsproduct.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|solutionrelative:src\\cqrsproduct.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.infrastructure\\cqrsproduct.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A8E8153-EECB-4EBD-8A05-661571A3238F}|src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj|solutionrelative:src\\cqrsproduct.infrastructure\\cqrsproduct.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\cqrsproduct.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\cqrsproduct.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.api\\cqrsproduct.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{23DA5AB1-BAC0-4FDC-A282-D77374672983}|src\\CqrsProduct.Api\\CqrsProduct.Api.csproj|solutionrelative:src\\cqrsproduct.api\\cqrsproduct.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D9AE2A-7195-4AD9-AE7D-ECD1ACE2ECC3}|src\\CqrsProduct.Domain\\CqrsProduct.Domain.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D9AE2A-7195-4AD9-AE7D-ECD1ACE2ECC3}|src\\CqrsProduct.Domain\\CqrsProduct.Domain.csproj|solutionrelative:src\\cqrsproduct.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|c:\\users\\alish\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\cqrsproduct\\src\\cqrsproduct.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBBF43D5-F002-4790-A63B-6815C3E70ABB}|src\\CqrsProduct.Application\\CqrsProduct.Application.csproj|solutionrelative:src\\cqrsproduct.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251003082333_test1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\Migrations\\20251003082333_test1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Infrastructure\\Persistence\\Migrations\\20251003082333_test1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\Migrations\\20251003082333_test1.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Infrastructure\\Persistence\\Migrations\\20251003082333_test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:23:34.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\Program.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:22:59.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Api\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Api\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:21:36.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetProductByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdHandler.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:20:39.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetAllProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductHandler.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:20:18.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductHandler.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:19:57.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductHandler.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:19:40.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateProductHandler.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductHandler.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductHandler.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductHandler.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:19:22.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetProductByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdQuery.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Queries\\GetProductById\\GetProductByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:19:03.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllProductQuery.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductQuery.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductQuery.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductQuery.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Queries\\GetAllProducts\\GetAllProductQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:18:47.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Commands\\DeleteProduct\\DeleteProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:18:28.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Commands\\UpdateProduct\\UpdateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:18:08.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:17:50.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Dtos\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:17:31.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductWriteRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:15:19.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Infrastructure\\Persistence\\Repositories\\ProductReadRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:14:59.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IProductWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Interfaces\\IProductWriteRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Interfaces\\IProductWriteRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Interfaces\\IProductWriteRepository.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Interfaces\\IProductWriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:13:59.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:08:17.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProductReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Interfaces\\IProductReadRepository.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Interfaces\\IProductReadRepository.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Interfaces\\IProductReadRepository.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Interfaces\\IProductReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:13:35.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:12:37.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CqrsProduct.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T08:12:08.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:09:43.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CqrsProduct.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj",
+              "RelativeToolTip": "src\\CqrsProduct.Infrastructure\\CqrsProduct.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T08:11:20.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CqrsProduct.Application",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\CqrsProduct.Application.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\CqrsProduct.Application.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\CqrsProduct.Application.csproj",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\CqrsProduct.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T08:11:09.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CqrsProduct.Api",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\CqrsProduct.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Api\\CqrsProduct.Api.csproj",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Api\\CqrsProduct.Api.csproj",
+              "RelativeToolTip": "src\\CqrsProduct.Api\\CqrsProduct.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T08:10:52.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Domain\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:07:56.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\CqrsProduct.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\alish\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\hometask\\CqrsProduct\\src\\CqrsProduct.Application\\Class1.cs",
+              "RelativeToolTip": "src\\CqrsProduct.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:07:33.507Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
